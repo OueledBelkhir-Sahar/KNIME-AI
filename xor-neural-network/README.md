@@ -22,12 +22,6 @@ Solve the XOR logic gate and compare three learning rules.
 - **Gradient descent**: weights are updated to minimize a loss
   function (multi-layer network).
 
-## Results
-| Method | Accuracy | Comment |
-|---|---|---|
-| Hebbian | ... | |
-| Perceptron | ... | |
-| Gradient descent | ... | |
 
 ## Requirements
 - KNIME Analytics Platform
