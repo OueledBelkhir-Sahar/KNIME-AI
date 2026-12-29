@@ -1,11 +1,11 @@
-#Linear Regression (KNIME)
+## Linear Regression (KNIME)
 
 ## Objective
 Generate synthetic data, preprocess it and estimate the
 coefficients of a linear model.
 
 ## Workflow overview
-![KNIME workflow](workflow.svg)
+![KNIME workflow](Linear_Regression_workflow/workflow.svg)
 
 ## Steps
 1. Generate the random variables `x1` and `x2`
