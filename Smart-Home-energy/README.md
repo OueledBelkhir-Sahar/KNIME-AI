@@ -8,6 +8,7 @@ networks, then use fuzzy logic to make energy management
 decisions.
 
 ## Workflow overview
+![KNIME workflow](Smart-Home-energy/workflow.svg)
 **[Download the KNIME workflow](smart-home-workflow.knwf)**
 
 
